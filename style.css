@@ -1,0 +1,133 @@
+h1 { /** Estilo del Titulo de RAMA ORIGINAL*/
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    width: 100%;
+}
+ h1 .logo { /** Estilo del Logo del escudo Hyliano*/
+    text-align: middle;
+    width: 2%;
+    height: auto;
+    margin-left: 10px;
+
+}
+
+
+.Skyward { /** Estilo del Skyward Sword*/
+    background: linear-gradient(to bottom,rgb(74, 142, 187), #cefdb3, #fffec3); /** Para el degradado del fondo*/
+    border-width: 2px;
+    border-style: solid;
+    border-color: cadetblue;
+    text-align:center;
+    header {
+        font-size: 30px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    img { /** Estilo de la imagen*/
+        text-align: center;
+        width: 12.5%;
+        height: auto;
+    }
+    iframe {    /** Estilo del video*/
+        border-bottom: 5px;
+    }
+}
+
+
+h3 { /** Estilo de la flecha de intersección y para poder mostar cada imagen al lado*/
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    width: 100%;
+    margin-top :  0px;
+    margin-bottom : 0px;    
+    font-size: 200px;
+    text-align: center;
+}
+
+h3 .cubo { /** Estilo del cubo en la primera flecha*/
+    text-align: middle;
+    width: 5%;
+    height: auto;
+    margin-left: 10px;
+}
+
+h3 .minish { /** Estilo del Link minish en la segunda flecha*/
+    text-align: middle;
+    width: 5%;
+    height: auto;
+    margin-left: 10px;
+}
+
+h3 .rupia {     /** Estilo de la rupia en la tercera flecha*/
+    text-align: middle;
+    width: 5%;
+    height: auto;
+    margin-left: 10px;
+}
+
+ 
+.Minish { /** Estilo del Minish Cap*/
+    background: linear-gradient(to bottom,rgb(21, 105, 0), #96a31e, #adab00);
+    border-width: 2px;
+    border-style: solid;
+    border-color: cadetblue;
+    text-align:center;
+    header {
+        font-size: 30px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    img {
+        text-align: center;
+        width: 15%;
+        height: auto;
+    }
+    iframe {
+        border-bottom: 5px;
+    }
+}
+
+.Four-Swords {  /** Estilo del Four Swords Adventures*/
+    background: linear-gradient(to bottom,rgb(24, 121, 0), #0b925e, #00a782);
+    border-width: 2px;
+    border-style: solid;
+    border-color: cadetblue;
+    text-align:center;
+    header {
+        font-size: 30px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    img {
+        text-align: center;
+        width: 15%;
+        height: auto;
+    }
+    iframe {
+        border-bottom: 5px;
+    }
+}
+
+
+.Ocarina { /** Estilo del Ocarina of Time*/
+    background: linear-gradient(to right,rgb(221, 81, 0), #5e9900, #01499b);
+    border-width: 2px;
+    border-style: solid;
+    border-color: cadetblue;
+    text-align:center;
+    header {
+        font-size: 30px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    img {
+        text-align: center;
+        width: 30%;
+        height: auto;
+    }
+    iframe {
+        border-bottom: 5px;
+    }
+}
